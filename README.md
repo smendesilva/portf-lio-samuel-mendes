@@ -2,7 +2,7 @@
 
 Departamento Pessoal · Administrativo · Área Fiscal
 
-Técnico em Contabilidade com CRC ativo, 15 anos na área administrativa, à frente do SM Contábil — Assessoria e Consultoria Contábil.
+Técnico em Contabilidade com CRC ativo, 15 anos na área administrativa e criador do SM Contábil, sistema de contabilidade próprio completo — módulos Contábil, Fiscal e DP, integração com a SEFAZ, busca de CNPJ pela Brasil API, emissão de NF-e e integração com eSocial.
 
 Página do portfólio: `index.html` (GitHub Pages).
 
